@@ -11,6 +11,3 @@ __pycache__/
 # Jupyter
 .ipynb_checkpoints/
 
-
-# Claude Code Artifacts
-.claude/
